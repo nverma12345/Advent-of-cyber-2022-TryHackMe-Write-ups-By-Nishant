@@ -60,7 +60,7 @@ python3 vol.py -f workstation.vmem windows.pslist
 
 ![](https://miro.medium.com/max/855/1*5i1m7Jvxe8VkGWgYuFJKSA.png)
 
-Answer: mysterygift.ex
+Answer: mysterygift.exe
 
 3. What is the Process ID (PID) of this binary?
 
